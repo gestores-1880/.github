@@ -35,3 +35,9 @@
 ```bash
 # Ejemplo: docker compose run --rm django pytest
 ```
+
+## Regresión
+<!-- Obligatoria en PRs a develop. Una sola línea, sin comentarios en la misma línea.
+     IDs: columna ID de .board/regression-contracts.md (minúsculas, dígitos y guiones).
+     all = suite completa | none = no correr E2E | lista = subset -->
+regression-e2e: none
